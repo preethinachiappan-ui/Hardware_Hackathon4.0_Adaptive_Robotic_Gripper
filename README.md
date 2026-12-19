@@ -223,8 +223,9 @@ Documentation of the **CraftifAI FirmGen** workflow used during this build:
 
 ### Team Photo
 
-![Team photo](images/team-photo.jpg)
-**[ADD TEAM PHOTO: Save as `images/team-photo.jpg`]**
+![Team photo holding the adaptive robotic gripper](images/team-photo.jpg)
+
+![Alternate team photo holding the adaptive robotic gripper](images/team-photo-2.jpg)
 
 ---
 
@@ -302,5 +303,5 @@ Hardware_Hackathon4.0_Adaptive_Robotic_Gripper/
 - [ ] Firmware source code is uploaded in `firmware/`
 - [ ] Exported FirmGen chat file and screenshots are uploaded in `firmgen/`
 - [x] STEP assembly (`cad/00_full_assembly_v6.step`) plus STL and DXF files uploaded in `cad/`
-- [ ] 4–6 hardware photos and 1 team photo are uploaded in `images/`
+- [ ] 4–6 hardware photos added in `images/` (**[x]** team photo uploaded: `images/team-photo.jpg`, `images/team-photo-2.jpg`)
 - [x] Demo video clips uploaded in `video/` (**[CONFIRM final 1–2 min combined video]**)
